@@ -1,0 +1,31 @@
+{
+  "name": "mp-tracker",
+  "version": "1.0.0",
+  "description": "Webpage screenshot and text analysis tool with AI summarization",
+  "type": "module",
+  "main": "screenshot.js",
+  "scripts": {
+    "screenshot": "node screenshot.js",
+    "analyze": "node analyze.js",
+    "summarize": "node summarize.js",
+    "start": "node screenshot.js"
+  },
+  "dependencies": {
+    "openai": "^5.18.1",
+    "puppeteer": "^24.17.1",
+    "dotenv": "^16.4.7"
+  },
+  "keywords": [
+    "screenshot",
+    "web-scraping",
+    "text-extraction",
+    "ai-summarization",
+    "puppeteer",
+    "deepseek"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
